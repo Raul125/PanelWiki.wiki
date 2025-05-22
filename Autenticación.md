@@ -230,7 +230,6 @@ Solo guardamos la información mínima necesaria:
 
 ## 🔗 Enlaces Relacionados
 
-- **[[Primeros Pasos]]** - Configuración inicial completa
 - **[[Gestión de Perfil]]** - Personalizar tu cuenta
 - **[[Problemas Comunes]]** - Más soluciones
 - **[[Navegación Básica]]** - Explorar el panel

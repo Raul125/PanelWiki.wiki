@@ -1,4 +1,4 @@
-# 💬 Sincronización con Discord
+# 💬 Sincronización con Discord y Steam
 
 La sincronización con Discord es un proceso automático e integral que conecta los usuarios del panel web con sus cuentas de Discord  Este sistema garantiza que los roles, permisos y estado de los usuarios se mantengan coherentes entre todas las plataformas de la comunidad.
 
@@ -12,9 +12,9 @@ La sincronización con Discord es un proceso automático e integral que conecta 
 1. **Usuario inicia sesión** → Accede al panel web
 2. **Redirección OAuth Discord** → Automática e inevitable
 3. **Autorización Discord** → Usuario concede permisos
-
-4. **Creación de perfil unificado** → Ambas cuentas vinculadas
-5. **Sincronización inicial** → Roles y datos actualizados
+4. *Autorización Steam** → Usuario concede permisos
+5. **Creación de perfil unificado** → Ambas cuentas vinculadas
+6. **Sincronización inicial** → Roles y datos actualizados
 
 #### **🚫 Sin Opciones de Control**
 - **No hay botones de vincular/desvincular** → Proceso obligatorio

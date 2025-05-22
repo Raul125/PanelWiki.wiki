@@ -325,7 +325,7 @@ Cuando se aplica una sanción, el sistema envía automáticamente:
 - **[[Gestión de Reportes]]** - Revisar reportes de jugadores
 - **[[Perfiles de Jugadores]]** - Investigar usuarios específicos
 - **[[Logs de Auditoría]]** - Registro de acciones administrativas
-- **[[Sincronización con Discord]]** - Configurar integración
+- **[[Sincronización con Discord y Steam]]** - Configurar integración
 - **[[Configuración del Sistema]]** - Parámetros administrativos
 
 ---

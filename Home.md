@@ -115,7 +115,7 @@ Si eres moderador o administrador:
 
 ## 📋 Información del Proyecto
 
-**Desarrollado por**: Raúl Rueda Hurtado  
+**Desarrollado por**: Raúl R.
 **Tecnologías**: Blazor WebAssembly, ASP.NET Core, MySQL, MudBlazor  
 **Versión**: 1.0.0  
 **Última actualización**: Mayo 2025  

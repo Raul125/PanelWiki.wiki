@@ -334,6 +334,6 @@ HasChangesRequiringRestart() → bool
 
 **⚙️ Configura con Sabiduría, Administra con Poder**
 
-¿Necesitas ayuda con la configuración del sistema? Consulta en el canal admin de [[Discord](https://discord.neoncommunity.eu/)](https://discord.neoncommunity.eu/) o revisa **[[API REST]]**
+¿Necesitas ayuda con la configuración del sistema? Consulta en el canal admin de [[Discord](https://discord.neoncommunity.eu/)](https://discord.neoncommunity.eu/)
 
 </div>

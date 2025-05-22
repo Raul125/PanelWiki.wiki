@@ -338,7 +338,6 @@ Esta sección responde a las preguntas más comunes sobre el panel de NeonCommun
 
 **📋 Recursos adicionales:**
 - **[[Problemas Comunes]]** → Soluciones técnicas detalladas
-- **[[Guía de Usuario]]** → Manual completo del panel
 - **[[Panel de Moderación]]** → Para herramientas de staff
 
 **💬 Contacto directo:**

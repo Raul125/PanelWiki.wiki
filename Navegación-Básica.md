@@ -330,7 +330,6 @@ En dispositivos móviles aparece un **botón de menú** (tres líneas):
 
 ## 🔗 Enlaces Relacionados
 
-- **[[Primeros Pasos]]** - Configuración inicial
 - **[[Autenticación]]** - Login y cuentas vinculadas
 - **[[Gestión de Perfil]]** - Personalizar tu cuenta
 - **[[Panel de Moderación]]** - Herramientas de staff

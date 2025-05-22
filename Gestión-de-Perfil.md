@@ -264,7 +264,6 @@ Solo aparece si tienes **algún tipo de sanción**:
 
 ## 🔗 Enlaces Relacionados
 
-- **[[Primeros Pasos]]** - Configuración inicial del panel
 - **[[Autenticación]]** - Vincular cuentas Discord/Steam
 - **[[Ver Mis Sanciones]]** - Detalle completo de infracciones
 - **[[Estadísticas y Logros]]** - Información extendida de juego

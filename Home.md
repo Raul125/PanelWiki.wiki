@@ -114,11 +114,11 @@ Para desarrolladores y plugins:
 ¿Buscas algo específico? Utiliza estas palabras clave:
 
 - **"ban"** → [[Crear Ban]], [[Editar Sanciones]], [[Revocar Sanciones]]
-- **"warn"** → [[Crear Warn]], [[Sistema de Advertencias]]
-- **"mute"** → [[Crear Mute]], [[Gestión de Sanciones]]
+- **"warn"** → [[Crear Warn]]
+- **"mute"** → [[Crear Mute]]
 - **"reporte"** → [[Sistema de Reportes]], [[Gestión de Reportes]]
 - **"perfil"** → [[Gestión de Perfil]], [[Perfiles de Jugadores]]
-- **"discord"** → [[Sincronización con Discord]], [[Autenticación]]
+- **"discord"** → [[Sincronización con Discord y Steam]], [[Autenticación]]
 - **"estadísticas"** → [[Estadísticas y Logros]]
 - **"roles"** → [[Sistema de Roles]], [[Gestión de Usuarios]]
 - **"problemas"** → [[Problemas Comunes]], [[FAQ]]

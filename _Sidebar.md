@@ -69,7 +69,6 @@
 ---
 
 ### 🔗 **Enlaces Externos**
-- [🎮 Panel Web](https://panel.neoncommunity.gg)
-- [💬 Discord](https://discord.gg/neoncommunity)
-- [📊 API Docs](https://panel.neoncommunity.gg/swagger)
-- [🐛 Issues](https://github.com/tu-usuario/tu-repo/issues)
+- [🎮 Panel Web](https://panel.neoncommunity.eu)
+- [💬 Discord](https://discord.neoncommunity.eu)
+- [🐛 Issues](https://github.com/Raul125/PanelWiki/issues)

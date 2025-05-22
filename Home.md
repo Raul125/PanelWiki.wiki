@@ -77,7 +77,7 @@ Para administradores del sistema:
 - **[[Sistema de Roles]]** - Configurar roles y permisos
 
 **Integración y Sincronización:**
-- **[[Sincronización con Discord]]** - Configurar integración con Discord
+- **[[Sincronización con Discord y Steam]]** - Configurar integración con Discord y Steam
 - **[[Sincronización con SCP-SL]]** - Sincronizar con servidores de juego
 - **[[Configuración del Sistema]]** - Ajustes generales del panel
 

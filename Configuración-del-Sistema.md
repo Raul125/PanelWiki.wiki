@@ -301,11 +301,10 @@ HasChangesRequiringRestart() → bool
 ## 🔗 Enlaces Relacionados
 
 - **[[Sistema de Roles]]** - Configuración de permisos
-- **[[Sincronización con Discord]]** - Uso de credenciales Discord
+- **[[Sincronización con Discord y Steam]]** - Uso de credenciales Discord
 - **[[Sincronización con SCP-SL]]** - API keys del servidor
 - **[[Gestión de Usuarios]]** - Aplicación de restricciones
 - **[[Logs de Auditoría]]** - Registro de cambios de configuración
-- **[[API REST]]** - Endpoints que usan esta configuración
 
 ---
 

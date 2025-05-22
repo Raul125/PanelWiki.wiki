@@ -367,7 +367,7 @@ El panel de búsqueda permite localizar usuarios específicos usando múltiples 
 - **[[Sistema de Roles]]** - Configuración de roles y permisos
 - **[[Perfiles de Jugadores]]** - Vista detallada de usuarios SL
 - **[[Logs de Auditoría]]** - Registro de cambios de roles
-- **[[Sincronización con Discord]]** - Gestión de roles en Discord
+- **[[Sincronización con Discord y Steam]]** - Gestión de roles en Discord
 - **[[Configuración del Sistema]]** - Ajustes administrativos generales
 
 ---

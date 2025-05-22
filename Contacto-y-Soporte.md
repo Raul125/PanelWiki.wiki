@@ -335,7 +335,6 @@ Queremos agradecer a todo el **staff voluntario** que dedica su tiempo a ayudar 
 ### **📚 Documentación Relacionada**
 - **[[FAQ]]** → Preguntas frecuentes resueltas
 - **[[Problemas Comunes]]** → Soluciones técnicas detalladas
-- **[[Guía de Usuario]]** → Manual de uso completo
 - **[[Panel de Moderación]]** → Herramientas para staff
 
 ---

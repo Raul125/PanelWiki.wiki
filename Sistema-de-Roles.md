@@ -352,7 +352,7 @@ Peso 1   → Usuario Regular
 
 - **[[Gestión de Usuarios]]** - Asignación de roles a usuarios
 - **[[Logs de Auditoría]]** - Registro de cambios en roles
-- **[[Sincronización con Discord]]** - Integración de roles
+- **[[Sincronización con Discord y Steam]]** - Integración de roles
 - **[[Sincronización con SCP-SL]]** - Rangos en el juego
 - **[[Panel de Moderación]]** - Herramientas por rol
 - **[[Configuración del Sistema]]** - Ajustes globales de roles

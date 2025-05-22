@@ -42,7 +42,7 @@
 - **[[Sistema de Roles]]**
 
 **Sincronización:**
-- [[Sincronización con Discord]]
+- [[Sincronización con Discord y Steam]]
 - [[Sincronización con SCP-SL]]
 
 - **[[Configuración del Sistema]]**

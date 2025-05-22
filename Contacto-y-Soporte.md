@@ -36,31 +36,13 @@ Discord es nuestro **canal principal de soporte** donde puedes obtener ayuda en 
 
 #### **📋 Canales de Soporte Disponibles**
 
-**🔧 #soporte-panel**
+**🔧 #schat-soporte**
 - **Para:** Problemas técnicos del panel web
 - **Tiempo de respuesta:** 1-6 horas típicamente
 - **Tipo de ayuda:** Bugs, errores, funcionalidades
 - **Staff asignado:** Administradores técnicos
 
-**🎮 #soporte-general**
-- **Para:** Dudas generales, reglas, gameplay
-- **Tiempo de respuesta:** 15-60 minutos típicamente
-- **Tipo de ayuda:** Preguntas básicas, orientación
-- **Staff asignado:** Moderadores y comunidad
-
-**🚨 #reportes-bugs**
-- **Para:** Reportar errores específicos del sistema
-- **Tiempo de respuesta:** 24-48 horas
-- **Tipo de ayuda:** Bugs confirmados, problemas técnicos
-- **Staff asignado:** Desarrolladores y administradores
-
-**⚖️ #apelaciones**
-- **Para:** Apelar sanciones aplicadas
-- **Tiempo de respuesta:** 24-72 horas
-- **Tipo de ayuda:** Revisión de bans, warns, mutes
-- **Staff asignado:** Administradores senior
-
-**💎 #soporte-vip**
+**💎 #soporte-donadores**
 - **Para:** Problemas relacionados con donaciones
 - **Tiempo de respuesta:** 12-24 horas
 - **Tipo de ayuda:** Beneficios VIP, pagos, reembolsos

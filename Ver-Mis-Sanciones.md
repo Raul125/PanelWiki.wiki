@@ -243,7 +243,6 @@ El sistema calcula tu tiempo de juego de dos formas:
 - **[[Gestión de Perfil]]** - Ver información completa de tu cuenta  
 - **[[Sistema de Reportes]]** - Cómo reportar otros jugadores
 - **[[Panel de Moderación]]** - Herramientas para staff
-- **[[Primeros Pasos]]** - Configuración inicial del panel
 - **[[Navegación Básica]]** - Moverse por el sistema
 - **[[Problemas Comunes]]** - Soluciones frecuentes
 

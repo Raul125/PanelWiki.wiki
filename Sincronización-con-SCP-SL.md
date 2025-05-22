@@ -317,13 +317,12 @@ Sanción aplicada   → Registro automático en panel
 
 ## 🔗 Enlaces Relacionados
 
-- **[[Sincronización con Discord]]** - Integración con Discord
+- **[[Sincronización con Discord y Steam]]** - Integración con Discord
 - **[[Sistema de Roles]]** - Configuración de SlRole
 - **[[Crear Ban]]** - Sanciones aplicadas al servidor
 - **[[Crear Mute]]** - Restricciones de comunicación
 - **[[Logs de Auditoría]]** - Registro de acciones del servidor
 - **[[Cliente Unity]]** - Documentación técnica del plugin
-- **[[API REST]]** - Endpoints utilizados por el cliente
 
 ---
 

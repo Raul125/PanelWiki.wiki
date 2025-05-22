@@ -67,10 +67,9 @@ Si eres moderador o administrador:
 ## 🔗 Enlaces Rápidos
 
 ### 🌐 **Accesos Directos**
-- **[[🎮 Acceder al Panel](https://panel.neoncommunity.gg/)](https://panel.neoncommunity.gg)** - Ir a la aplicación
-- **[[💬 Discord](https://discord.gg/neoncommunity)](https://discord.gg/neoncommunity)** - Únete a la comunidad
-- **[[🎯 Servidores SCP](https://claude.ai/chat/b353dbf2-3631-4a5c-8118-e2ff7706c35f)](steam://connect/servidor.neoncommunity.gg)** - Conectar al juego
-- **[[📖 Documentación API](https://panel.neoncommunity.gg/swagger)](https://panel.neoncommunity.gg/swagger)** - Para desarrolladores
+- **[[🎮 Acceder al Panel](https://panel.neoncommunity.eu/)](https://panel.neoncommunity.eu)** - Ir a la aplicación
+- **[[💬 Discord](https://discord.neoncommunity.eu)](https://discord.neoncommunity.eu)** - Únete a la comunidad
+- **[[📖 Documentación API](https://panel.neoncommunity.eu/swagger)](https://panel.neoncommunity.eu/swagger)** - Para desarrolladores
 
 ### 📚 **Secciones de la Wiki**
 - **[[🚀 Primeros Pasos|Primeros-Pasos]]** - Configuración inicial
@@ -129,7 +128,7 @@ Si eres moderador o administrador:
 
 *Juntos construimos una mejor experiencia de juego*
 
-[![Discord](https://img.shields.io/badge/Discord-Únete-7289da?style=for-the-badge&logo=discord)](https://discord.gg/neoncommunity)
-[![Panel](https://img.shields.io/badge/Panel-Acceder-7c3aed?style=for-the-badge&logo=web)](https://panel.neoncommunity.gg)
+[![Discord](https://img.shields.io/discord/520605518746615809?label=Discord)](https://discord.neoncommunity.eu)
+[![Panel](https://img.shields.io/badge/Panel-Acceder-7c3aed?style=for-the-badge&logo=web)](https://panel.neoncommunity.eu)
 
 </div>

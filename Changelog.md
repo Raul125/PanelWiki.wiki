@@ -65,7 +65,7 @@ Primera versión pública.
 
 **📝 Mantenemos la Transparencia en Cada Cambio**
 
-¿Tienes sugerencias o encontraste un bug? Repórtalo en [Discord](https://discord.neoncommunity.eu/) o [GitHub](https://github.com/tu-usuario/tu-repo/issues)
+¿Tienes sugerencias o encontraste un bug? Repórtalo en [Discord](https://discord.neoncommunity.eu/) o [GitHub](https://github.com/Raul125/PanelWiki/issues)
 
 **🚀 ¡Gracias por hacer NeonCommunity mejor cada día!**
 

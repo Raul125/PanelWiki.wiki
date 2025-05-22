@@ -300,7 +300,6 @@ Sino:
 - **[[Ver Mis Sanciones]]** - Historial de infracciones
 - **[[Sistema de Reportes]]** - Reportar otros jugadores
 - **[[Navegación Básica]]** - Moverse por el panel
-- **[[Primeros Pasos]]** - Configuración inicial
 - **[[Problemas Comunes]]** - Soluciones frecuentes
 
 ---

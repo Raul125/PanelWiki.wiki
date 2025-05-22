@@ -412,8 +412,6 @@ NeonCommunity se compromete a:
 
 #### **📚 Documentación Relacionada**
 - **[[Glosario]]** → Términos y definiciones
-- **[[Guía de Usuario]]** → Manual de uso
-- **[[Panel de Moderación]]** → Herramientas de staff
 
 ---
 

@@ -417,7 +417,6 @@ Esta sección contiene las soluciones a los problemas más frecuentes que pueden
 
 ### **📚 Recursos Adicionales**
 - **[[FAQ]]** → Preguntas frecuentes
-- **[[Guía de Usuario]]** → Manual básico
 - **[[Panel de Moderación]]** → Herramientas de staff
 - **[[Configuración del Sistema]]** → Para administradores
 

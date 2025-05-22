@@ -565,8 +565,6 @@ Si hay un término que crees que debería estar en el glosario:
 
 ### **📚 Recursos Adicionales**
 - **[[FAQ]]** → Preguntas frecuentes
-- **[[Documentación]]** → Guías completas
-- **[[Soporte]]** → Ayuda personalizada
 
 ---
 

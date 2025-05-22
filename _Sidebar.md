@@ -50,12 +50,7 @@
 ---
 
 ### 🔌 **Desarrollo**
-- **[[API REST]]**
 - **[[Cliente Unity]]**
-- **[[Webhooks]]**
-- **[[Arquitectura del Sistema]]**
-- **[[Configuración de Desarrollo]]**
-- **[[Guía de Contribución]]**
 
 ---
 

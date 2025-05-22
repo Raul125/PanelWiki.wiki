@@ -80,8 +80,8 @@ El Panel de Moderación es el centro de control para el equipo de staff de NeonC
 - **Reportes de uso** → Tendencias y patrones
 
 #### **🔄 Sincronización**
-- **[[Sincronización con Discord]]** → Gestión de roles automática
-- **[[Sincronización con SCP:SL]]** → Aplicación de sanciones al juego
+- **[[Sincronización con Discord y Steam]]** → Gestión de roles automática
+- **[[Sincronización con SCP-SL]]** → Aplicación de sanciones al juego
 - **Estado en tiempo real** → Verificación de conectividad
 - **Resolución de conflictos** → Corrección de errores
 
